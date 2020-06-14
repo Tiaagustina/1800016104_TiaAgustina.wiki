@@ -18,7 +18,7 @@
 
 
 ![MINGW64__d_Tia Agustina_tekweb 14_06_2020 19_46_35](https://user-images.githubusercontent.com/62325222/84593978-74ad1f00-ae79-11ea-9a73-47f868baeb7e.png)
-7. Lalu ketik localhost/latihan1/Biodata.html
+7. Lalu ketik localhost/tugas1/tugas1.html
 Seperti berikut ini
 
 ![localhost_tugas1_tugas1 html - Google Chrome 14_06_2020 19_50_13](https://user-images.githubusercontent.com/62325222/84593999-93abb100-ae79-11ea-81a9-a47e13fc09c4.png)
@@ -27,7 +27,7 @@ Seperti berikut ini
 
 ![localhost_tugas1_tugas1 html - Google Chrome 14_06_2020 19_50_21](https://user-images.githubusercontent.com/62325222/84594006-9c03ec00-ae79-11ea-9566-c307dba60282.png)
 
-9. Ketik Lagi untuk tugas 2 pada localhost/latihan2/Biodata.html
+9. Ketik Lagi untuk tugas 2 pada localhost/tugas2/tugas2.html
 Seperti berikut ini
 
 ![localhost_tugas1_tugas1 html - Google Chrome 14_06_2020 19_52_59](https://user-images.githubusercontent.com/62325222/84594050-c2c22280-ae79-11ea-9988-a7ab2abfee32.png)
