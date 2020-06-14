@@ -13,9 +13,9 @@
 
 ![_form - Notepad 14_06_2020 19_46_25](https://user-images.githubusercontent.com/62325222/84593966-6232e580-ae79-11ea-9622-419f9f185259.png)
 
-5. Lalu membuat folder didalam xampp htdocs,dan masukan hasil kodingan kedalam folder
+5. Selanjutnya hidupkan xampp mysql dan apache
+6. Lalu membuat folder didalam xampp htdocs,dan masukan hasil kodingan kedalam folder
 
-6. Selanjutnya hidupkan xampp mysql dan apache
 
 ![MINGW64__d_Tia Agustina_tekweb 14_06_2020 19_46_35](https://user-images.githubusercontent.com/62325222/84593978-74ad1f00-ae79-11ea-9a73-47f868baeb7e.png)
 7. Lalu ketik localhost/latihan1/Biodata.html
