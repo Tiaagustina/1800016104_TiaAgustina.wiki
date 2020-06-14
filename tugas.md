@@ -27,7 +27,7 @@ Seperti berikut ini
 
 ![localhost_tugas1_tugas1 html - Google Chrome 14_06_2020 19_50_21](https://user-images.githubusercontent.com/62325222/84594006-9c03ec00-ae79-11ea-9566-c307dba60282.png)
 
-9. Ketik Lagi untuk tugas 2 pada localhost/tugas2/tugas2.html
+9. Ketik Lagi untuk tugas 2 pada localhost/form/form.html
 Seperti berikut ini
 
 ![localhost_tugas1_tugas1 html - Google Chrome 14_06_2020 19_52_59](https://user-images.githubusercontent.com/62325222/84594050-c2c22280-ae79-11ea-9988-a7ab2abfee32.png)
