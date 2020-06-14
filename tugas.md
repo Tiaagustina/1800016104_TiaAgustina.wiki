@@ -1,7 +1,7 @@
 1. Langkah pertama membuat kodingan Html,untuk tugas 1 seperti di bawah ini
 ![_tugas1 - Notepad 14_06_2020 19_44_34](https://user-images.githubusercontent.com/62325222/84593940-2dbf2980-ae79-11ea-8992-9701586dcf60.png)
 
-2. Kemudian selanjutnya membuat kodingan untuk PHP,untuk tugas 2
+2. Kemudian selanjutnya membuat kodingan untuk PHP,untuk tugas 1
 
 ![_tugas1 - Notepad 14_06_2020 19_45_17](https://user-images.githubusercontent.com/62325222/84593949-3e6f9f80-ae79-11ea-9b91-ecdbf5067390.png)
 
